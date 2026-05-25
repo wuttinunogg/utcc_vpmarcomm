@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แผนงานรองอธิการบดีฝ่ายสื่อสารการตลาด ปีการศึกษา 2569 — UTCC</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Noto+Serif+Thai:wght@400;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0e1117;
+  --ink2: #2d3545;
+  --ink3: #5a6375;
+  --ink4: #8a92a1;
+  --paper: #f4f1ea;
+  --paper2: #ece8de;
+  --paper3: #e2ddd0;
+  --card: #ffffff;
+  --accent: #1b4f72;
+  --accent2: #2e86c1;
+  --accent3: #aed6f1;
+  --gold: #b7860b;
+  --gold2: #e0a800;
+  --gold-pale: #fef9e7;
+  --teal: #0e6655;
+  --teal-pale: #e8f8f5;
+  --red: #922b21;
+  --red-pale: #fdedec;
+  --amber: #9a5c0a;
+  --amber-pale: #fef5e7;
+  --green: #1a7a4a;
+  --green-pale: #e8f8f0;
+  --plum: #76448a;
+  --plum-pale: #f4ecf7;
+  --rule: #d5d0c7;
+  --rule2: #c5beae;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* ───── HEADER ───── */
+.masthead {
+  background: linear-gradient(135deg, #0e1117 0%, #1b2838 60%, #1b4f72 100%);
+  color: #f4f1ea;
+  padding: 56px 48px 48px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 4px solid var(--gold);
+}
+.masthead::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(224,168,0,0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+.masthead::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold2), transparent);
+}
+.mast-inner { max-width: 1280px; margin: 0 auto; position: relative; z-index: 2; }
+.mast-eyebrow {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--gold2);
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+.mast-title {
+  font-family: 'Noto Serif Thai', serif;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 14px;
+  letter-spacing: -0.01em;
+}
+.mast-sub {
+  font-size: 17px;
+  color: #c5beae;
+  margin-bottom: 28px;
+  max-width: 880px;
+  line-height: 1.65;
+}
+.mast-meta {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding-top: 22px;
+  border-top: 1px solid rgba(245,243,238,0.15);
+}
+.meta-item { display: flex; flex-direction: column; gap: 2px; }
+.meta-lbl {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold2);
+  font-weight: 500;
+}
+.meta-val { font-size: 15px; color: #f4f1ea; font-weight: 500; }
+
+/* ───── TABS ───── */
+.tab-bar {
+  background: var(--paper2);
+  border-bottom: 1px solid var(--rule);
+  padding: 0 48px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(14,17,23,0.04);
+}
+.tab-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.tab-btn {
+  font-family: inherit;
+  background: transparent;
+  border: none;
+  padding: 18px 22px;
+  font-size: 14px;
+  color: var(--ink3);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+  white-space: nowrap;
+  font-weight: 500;
+}
+.tab-btn:hover { color: var(--accent); background: rgba(27,79,114,0.04); }
+.tab-btn.active {
+  color: var(--accent);
+  border-bottom-color: var(--gold);
+  font-weight: 600;
+}
+.tab-num {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 11px;
+  line-height: 22px;
+  text-align: center;
+  margin-right: 8px;
+  font-weight: 600;
+}
+.tab-btn:not(.active) .tab-num { background: var(--ink4); }
+
+/* ───── CONTENT ───── */
+.wrap { max-width: 1280px; margin: 0 auto; padding: 48px; }
+.tab-content { display: none; animation: fadeIn 0.3s ease-out; }
+.tab-content.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+.section-eyebrow {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+.section-h {
+  font-family: 'Noto Serif Thai', serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.section-sub {
+  font-size: 16px;
+  color: var(--ink3);
+  margin-bottom: 36px;
+  max-width: 920px;
+  line-height: 1.65;
+}
+.section-rule {
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--rule) 80px, transparent 100%);
+  margin-bottom: 36px;
+}
+
+/* ───── CARDS ───── */
+.card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 26px 28px;
+  margin-bottom: 20px;
+  position: relative;
+}
+.card-stripe { border-left: 4px solid var(--accent); }
+.card-gold { border-left: 4px solid var(--gold); background: linear-gradient(180deg, #fffbf0 0%, #ffffff 80px); }
+.card-teal { border-left: 4px solid var(--teal); }
+.card-red { border-left: 4px solid var(--red); }
+.card-green { border-left: 4px solid var(--green); }
+.card-plum { border-left: 4px solid var(--plum); }
+
+.card-h {
+  font-family: 'Noto Serif Thai', serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+.card-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.card-sub {
+  font-size: 14px;
+  color: var(--ink3);
+  margin-bottom: 16px;
+  font-style: italic;
+}
+.card-body { font-size: 14.5px; color: var(--ink2); line-height: 1.75; }
+.card-body p { margin-bottom: 12px; }
+.card-body p:last-child { margin-bottom: 0; }
+.card-body strong { color: var(--ink); font-weight: 600; }
+.card-body ul { margin: 8px 0 12px 18px; }
+.card-body li { margin-bottom: 6px; }
+
+/* ───── GRIDS ───── */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 24px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+@media (max-width: 1000px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+}
+
+/* ───── HERO METRICS ───── */
+.metric-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 36px;
+}
+.metric {
+  padding: 26px 22px;
+  border-right: 1px solid var(--rule);
+  position: relative;
+}
+.metric:last-child { border-right: none; }
+.metric-lbl {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.metric-val {
+  font-family: 'Fraunces', serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+.metric-sub { font-size: 13px; color: var(--ink3); }
+@media (max-width: 1000px) {
+  .metric-row { grid-template-columns: 1fr 1fr; }
+  .metric:nth-child(2) { border-right: none; }
+  .metric:nth-child(1), .metric:nth-child(2) { border-bottom: 1px solid var(--rule); }
+}
+
+/* ───── VISION BANNER ───── */
+.vision-banner {
+  background: linear-gradient(135deg, #fffbf0 0%, #fef9e7 100%);
+  border: 1px solid var(--gold2);
+  border-left: 6px solid var(--gold);
+  padding: 32px 40px 32px 56px;
+  border-radius: 4px;
+  margin-bottom: 32px;
+  position: relative;
+}
+.vision-banner::before {
+  content: '"';
+  position: absolute;
+  top: -22px;
+  left: 20px;
+  font-family: 'Fraunces', serif;
+  font-size: 130px;
+  color: var(--gold2);
+  opacity: 0.25;
+  line-height: 1;
+}
+.vision-lbl {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.vision-quote {
+  font-family: 'Noto Serif Thai', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+.vision-body { font-size: 14.5px; color: var(--ink2); line-height: 1.75; }
+.vision-sig {
+  margin-top: 14px;
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--ink3);
+}
+
+/* ───── TIMELINE ───── */
+.timeline {
+  position: relative;
+  padding-left: 36px;
+  margin: 24px 0;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent) 0%, var(--gold) 50%, var(--teal) 100%);
+}
+.tl-item { position: relative; padding-bottom: 28px; }
+.tl-item::before {
+  content: '';
+  position: absolute;
+  left: -33px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 3px solid var(--accent);
+  z-index: 2;
+}
+.tl-item.gold::before { border-color: var(--gold); }
+.tl-item.teal::before { border-color: var(--teal); }
+.tl-item.plum::before { border-color: var(--plum); }
+.tl-q {
+  font-family: 'Fraunces', serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.tl-h {
+  font-family: 'Noto Serif Thai', serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.tl-body { font-size: 14px; color: var(--ink2); line-height: 1.7; }
+.tl-body ul { margin: 6px 0 6px 16px; }
+
+/* ───── PILLARS ───── */
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.pillar {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  padding: 22px 20px;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+.pillar::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+}
+.pillar.p1::before { background: var(--gold); }
+.pillar.p2::before { background: var(--accent); }
+.pillar.p3::before { background: var(--teal); }
+.pillar.p4::before { background: var(--plum); }
+.pillar-num {
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--ink4);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.pillar-h {
+  font-family: 'Noto Serif Thai', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+  line-height: 1.35;
+}
+.pillar-body { font-size: 13px; color: var(--ink2); line-height: 1.65; }
+@media (max-width: 1000px) { .pillars { grid-template-columns: repeat(2, 1fr); } }
+
+/* ───── TABLE ───── */
+.tbl-wrap { overflow-x: auto; margin-bottom: 24px; border: 1px solid var(--rule); border-radius: 4px; background: var(--card); }
+.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.tbl th {
+  background: var(--paper2);
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink2);
+  border-bottom: 2px solid var(--rule2);
+}
+.tbl td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  color: var(--ink2);
+}
+.tbl tr:last-child td { border-bottom: none; }
+.tbl tr:hover td { background: rgba(27,79,114,0.025); }
+.tbl-rotate { font-weight: 600; color: var(--ink); }
+.tbl-num { font-family: 'Fraunces', serif; font-weight: 600; color: var(--accent); text-align: right; font-variant-numeric: tabular-nums; }
+
+/* ───── BADGES ───── */
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 3px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-right: 6px;
+}
+.b-accent { background: var(--accent3); color: var(--accent); }
+.b-gold { background: var(--gold-pale); color: var(--amber); }
+.b-teal { background: var(--teal-pale); color: var(--teal); }
+.b-red { background: var(--red-pale); color: var(--red); }
+.b-green { background: var(--green-pale); color: var(--green); }
+
+/* ───── BRIDGE / WHAT-CHANGED CALLOUT ───── */
+.bridge {
+  background: var(--card);
+  border: 1px dashed var(--rule2);
+  border-left: 4px solid var(--ink3);
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  border-radius: 4px;
+}
+.bridge-h {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.bridge-body { font-size: 14px; color: var(--ink2); line-height: 1.75; }
+
+/* ───── PROBLEM → ANSWER BLOCK ───── */
+.pa-block {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+.pa-prob {
+  background: var(--red-pale);
+  padding: 16px 22px;
+  border-bottom: 1px solid var(--rule);
+}
+.pa-prob-lbl {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.pa-prob-text {
+  font-family: 'Noto Serif Thai', serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.pa-ans { padding: 18px 22px; }
+.pa-ans-lbl {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.pa-ans-text { font-size: 14px; color: var(--ink2); line-height: 1.7; }
+
+/* ───── BUDGET ALLOCATION ───── */
+.budget-row {
+  display: grid;
+  grid-template-columns: 220px 1fr 140px 140px;
+  gap: 14px;
+  padding: 14px 18px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+.budget-name { font-weight: 600; color: var(--ink); font-size: 14px; }
+.budget-desc { font-size: 13px; color: var(--ink3); line-height: 1.55; }
+.budget-amt { font-family: 'Fraunces', serif; font-weight: 700; color: var(--accent); font-size: 18px; text-align: right; font-variant-numeric: tabular-nums; }
+.budget-pct { font-size: 12px; color: var(--ink3); text-align: right; }
+@media (max-width: 800px) { .budget-row { grid-template-columns: 1fr; } .budget-amt, .budget-pct { text-align: left; } }
+
+/* ───── FOOTER ───── */
+.footer {
+  background: var(--ink);
+  color: #c5beae;
+  padding: 36px 48px;
+  margin-top: 48px;
+  font-size: 13px;
+  text-align: center;
+}
+.footer-name {
+  font-family: 'Noto Serif Thai', serif;
+  color: var(--gold2);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+  .masthead { padding: 36px 24px 32px; }
+  .mast-title { font-size: 26px; }
+  .wrap { padding: 32px 20px; }
+  .tab-bar { padding: 0 16px; }
+  .section-h { font-size: 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═════ HEADER ═════ -->
+<header class="masthead">
+  <div class="mast-inner">
+    <div class="mast-eyebrow">แผนงานประจำปีการศึกษา · UTCC · Marketing Communications</div>
+    <h1 class="mast-title">แผนงานรองอธิการบดีฝ่ายสื่อสารการตลาด<br>ปีการศึกษา 2569</h1>
+    <p class="mast-sub">สิงหาคม 2569 — กรกฎาคม 2570 · ปีที่สองของกรอบกลยุทธ์ Build → <span style="color:#e0a800;font-weight:600">Grow</span> → Scale · แปลงโครงสร้างพื้นฐานที่สร้างเสร็จในปีการศึกษา 2567 ให้กลายเป็นการขยายผลที่วัดได้ในระดับแคมเปญ ช่องทาง จังหวัด และระบบ</p>
+    <div class="mast-meta">
+      <div class="meta-item">
+        <span class="meta-lbl">ผู้รับผิดชอบ</span>
+        <span class="meta-val">อาจารย์วุทธินันท์ อ๊อกกังวาล</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-lbl">ตำแหน่ง</span>
+        <span class="meta-val">รองอธิการบดีฝ่ายสื่อสารการตลาด</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-lbl">ระยะแผน</span>
+        <span class="meta-val">ส.ค. 2569 – ก.ค. 2570</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-lbl">งบประมาณคำขอ</span>
+        <span class="meta-val">งบประมาณคำขอประจำปี</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-lbl">เชื่อมโยงยุทธศาสตร์</span>
+        <span class="meta-val">มกค. 1.3 · 1.3.1 · 1.4 · 1.4.7</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ═════ TABS ═════ -->
+<nav class="tab-bar">
+  <div class="tab-inner">
+    <button class="tab-btn active" onclick="switchTab('tab-vision', this)"><span class="tab-num">1</span>วิสัยทัศน์</button>
+    <button class="tab-btn" onclick="switchTab('tab-bridge', this)"><span class="tab-num">2</span>จากปี 2568 สู่ปี 2569</button>
+    <button class="tab-btn" onclick="switchTab('tab-objectives', this)"><span class="tab-num">3</span>วัตถุประสงค์ &amp; KPI</button>
+    <button class="tab-btn" onclick="switchTab('tab-strategy', this)"><span class="tab-num">4</span>กลยุทธ์ 4 เสา</button>
+    <button class="tab-btn" onclick="switchTab('tab-roadmap', this)"><span class="tab-num">5</span>Roadmap รายไตรมาส</button>
+    <button class="tab-btn" onclick="switchTab('tab-budget', this)"><span class="tab-num">6</span>งบประมาณ</button>
+    <button class="tab-btn" onclick="switchTab('tab-solutions', this)"><span class="tab-num">7</span>แก้ปัญหา 4 ประการ</button>
+    <button class="tab-btn" onclick="switchTab('tab-people', this)"><span class="tab-num">8</span>คน &amp; วัฒนธรรม</button>
+    <button class="tab-btn" onclick="switchTab('tab-risk', this)"><span class="tab-num">9</span>ความเสี่ยง</button>
+  </div>
+</nav>
+
+<!-- ═════════════ TAB 1 — VISION ═════════════ -->
+<section id="tab-vision" class="tab-content active">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Vision &amp; Strategic Direction · Academic Year 2569</div>
+    <h2 class="section-h">วิสัยทัศน์ของรองอธิการบดีฝ่ายสื่อสารการตลาด</h2>
+    <p class="section-sub">เพื่อกำหนดทิศทางการขับเคลื่อนฝ่ายฯ ในปีการศึกษา 2569 ซึ่งเป็นปีของการ Scale เต็มรูปแบบ ต่อยอดจากการ Build (2567) และ Grow (2568)</p>
+    <div class="section-rule"></div>
+
+    <!-- PERSONAL VISION -->
+    <div class="vision-banner">
+      <div class="vision-lbl">วิสัยทัศน์รองอธิการบดีฝ่ายสื่อสารการตลาด</div>
+      <p class="vision-quote">"ฝ่ายสื่อสารการตลาดจะเป็นกลไกขับเคลื่อนภาพลักษณ์ ยอดนักศึกษา และความสามารถในการแข่งขันของ UTCC ในระดับอาเซียน ผ่านระบบ คน และเทคโนโลยีที่สร้างขึ้นเองจากภายใน — ไม่ใช่การพึ่งพา แต่คือการเป็นเจ้าของ"</p>
+      <p class="vision-body">วิสัยทัศน์ของรองอธิการบดีฝ่ายสื่อสารการตลาด มุ่งเน้น 3 แกนหลัก คือ (1) <strong>In-house Capability เป็นทรัพย์สินถาวรขององค์กร</strong> ทุกระบบ ทุกข้อมูล ทุกผลงานต้องเป็นของ UTCC ไม่ใช่ของ Agency (2) <strong>Data &amp; AI เป็นกระดูกสันหลัง</strong> ของการตัดสินใจทุกระดับ ตั้งแต่การวางแผนแคมเปญถึงการจัดสรรงบประมาณ (3) <strong>คนคือคำตอบสุดท้าย</strong> ระบบที่ดีจะอยู่ได้เพราะมีคนที่อยากอยู่ — การลงทุนในค่าตอบแทน Career Path และวัฒนธรรมการทำงาน เป็นหัวใจของความยั่งยืน</p>
+      <p class="vision-sig">— อาจารย์วุทธินันท์ อ๊อกกังวาล · รองอธิการบดีฝ่ายสื่อสารการตลาด</p>
+    </div>
+
+    <!-- DIVISION VISION -->
+    <div class="card card-stripe">
+      <div class="card-eyebrow">วิสัยทัศน์ฝ่ายสื่อสารการตลาด</div>
+      <div class="card-h">"สื่อสารสัมพันธ์ สร้างสรรค์ภาพลักษณ์ที่ทันสมัย สู่สถาบันชั้นนำด้านธุรกิจการค้าในอาเซียน"</div>
+      <div class="card-body">
+        <p>เป็นศูนย์กลางการสื่อสารการตลาดที่ส่งเสริมภาพลักษณ์และการรับนักศึกษาของ UTCC สู่สถาบันชั้นนำในอาเซียน โดยอาศัยการบูรณาการระหว่างกองประชาสัมพันธ์ (ปชส.) กองการตลาด (กกต.) และกองส่งเสริมการรับนักศึกษา (กสร.) ทำงานร่วมกันบนฐานข้อมูล เทคโนโลยี และวัฒนธรรมความร่วมมือ</p>
+      </div>
+    </div>
+
+    <!-- HERO METRICS -->
+    <h3 class="section-h" style="font-size:22px;margin-top:36px;margin-bottom:18px">ตัวเลขเป้าหมายของปี 2568</h3>
+    <div class="metric-row">
+      <div class="metric">
+        <div class="metric-lbl">เป้ายอดผู้สมัคร TCAS70</div>
+        <div class="metric-val">+15%</div>
+        <div class="metric-sub">ต่อยอดฐานปี 2568 (คาดการณ์ +12-15% YoY)</div>
+      </div>
+      <div class="metric">
+        <div class="metric-lbl">อัตราการยืนยันสิทธิ์</div>
+        <div class="metric-val">78%</div>
+        <div class="metric-sub">รักษาระดับสูงต่อเนื่องจากปี 2568</div>
+      </div>
+      <div class="metric">
+        <div class="metric-lbl">งบประมาณคำขอ 2569</div>
+        <div class="metric-val">~20M</div>
+        <div class="metric-sub">บาท · ใช้งานมีประสิทธิภาพสูงสุด</div>
+      </div>
+      <div class="metric">
+        <div class="metric-lbl">Digital ROI</div>
+        <div class="metric-val">3.8×</div>
+        <div class="metric-sub">ปี Scale · จาก 2.5× ในปี 2568</div>
+      </div>
+    </div>
+
+    <!-- 4 PILLARS -->
+    <h3 class="section-h" style="font-size:22px;margin-top:32px;margin-bottom:12px">กรอบภาพลักษณ์ 4 Pillars of UTCC</h3>
+    <p class="section-sub" style="margin-bottom:20px">กรอบที่วางไว้ในปี 2567 ถูกนำไปใช้เป็นแกนกลางของทุกแคมเปญในปี 2568 — ไม่เพิ่ม ไม่ลด แต่ "ลึก" และ "ครบ" ขึ้น</p>
+
+    <div class="pillars">
+      <div class="pillar p1">
+        <div class="pillar-num">01</div>
+        <div class="pillar-h">Happy University</div>
+        <p class="pillar-body">มหาวิทยาลัยที่เน้นความสุข ความสมดุล และคุณภาพชีวิตของนักศึกษา · เชื่อมยุทธศาสตร์ Happy Model (1.4)</p>
+      </div>
+      <div class="pillar p2">
+        <div class="pillar-num">02</div>
+        <div class="pillar-h">AI-First University</div>
+        <p class="pillar-body">บูรณาการ AI เข้ากับการเรียนการสอนและการบริหาร · ขับเคลื่อนผ่าน JAR-ViS, MAISON48, MarTech infrastructure</p>
+      </div>
+      <div class="pillar p3">
+        <div class="pillar-num">03</div>
+        <div class="pillar-h">Practice University</div>
+        <p class="pillar-body">เรียนรู้จากประสบการณ์จริง · เชื่อมเครือข่ายสภาหอการค้าไทย, Networking Day, Corporate Open House by Faculty</p>
+      </div>
+      <div class="pillar p4">
+        <div class="pillar-num">04</div>
+        <div class="pillar-h">International University</div>
+        <p class="pillar-body">มุมมองระดับโลก · ขยายผ่านนิทรรศการต่างประเทศ (UAE, Jakarta, Vietnam, Bali) และนักศึกษานานาชาติ</p>
+      </div>
+    </div>
+
+    <!-- KEY THEMES -->
+    <h3 class="section-h" style="font-size:22px;margin-top:36px;margin-bottom:12px">3 ธีมหลักของปี 2568</h3>
+    <div class="grid-3">
+      <div class="card card-stripe">
+        <div class="card-eyebrow">Theme 01</div>
+        <div class="card-h">Scale, Don't Rebuild</div>
+        <div class="card-body">ใช้สิ่งที่สร้างไว้แล้ว — Brand Book, In-house Digital Agency, AI Toolkit, 4 Pillars — ให้เกิดผลในวงกว้าง ไม่กลับไปสร้างใหม่ ขยายขอบเขตข้าม 3 กอง และข้ามคณะวิชาทุกคณะ</div>
+      </div>
+      <div class="card card-gold">
+        <div class="card-eyebrow">Theme 02</div>
+        <div class="card-h">Systemize the Wins</div>
+        <div class="card-body">เปลี่ยน "ความสำเร็จเฉพาะบุคคล" เป็น "ระบบ" — Centralized Asset Library, Micro Campaign Tracking, Workflow Templates, RACI Matrix เพื่อให้ผลลัพธ์ไม่ผูกกับคนคนเดียว</div>
+      </div>
+      <div class="card card-teal">
+        <div class="card-eyebrow">Theme 03</div>
+        <div class="card-h">Sustain the People</div>
+        <div class="card-body">ขยายระบบที่เริ่มในปี 2568 (Compensation Cycle 2 · Career Path Promotion จริง · Mentor-of-Mentors Track) · เริ่มสร้าง Leadership Pipeline สำหรับ Succession Planning</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 2 — FROM 2567 TO 2568 ═════════════ -->
+<section id="tab-bridge" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Connecting Year 2 (Grow) → Year 3 (Scale)</div>
+    <h2 class="section-h">จากปีการศึกษา 2568 สู่ปีการศึกษา 2569</h2>
+    <p class="section-sub">ปีการศึกษา 2567 (Build) สร้างฐาน · ปีการศึกษา 2568 (Grow) ขยายผล · แผนปีการศึกษา 2569 (Scale) คือการเก็บเกี่ยวผลตอบแทนแบบทบต้นจากทั้งสองปีที่ผ่านมา</p>
+    <div class="section-rule"></div>
+
+    <div class="bridge">
+      <div class="bridge-h">💡 หลักคิดของปีการศึกษา 2569</div>
+      <div class="bridge-body">ปีการศึกษา 2567 = <strong>BUILD</strong> (สร้างฐาน) · ปีการศึกษา 2568 = <strong>GROW</strong> (ขยายผล) · ปีการศึกษา 2569 = <strong>SCALE</strong> (เก็บเกี่ยวแบบทบต้น) — ปีนี้เป็นปีที่ทุกการลงทุนสะสมในสองปีก่อนหน้าจะแสดงผลตอบแทนจริง · AI-Powered Personalization จะทำงานเต็มกำลัง · CRM Data จะลด CPA ลงอย่างมีนัยสำคัญ · UTCC ต้องก้าวขึ้นเป็น Thought Leader ในระดับภูมิภาค</div>
+    </div>
+
+    <!-- BUILD-GROW-SCALE FRAMEWORK -->
+    <h3 class="section-h" style="font-size:20px;margin-top:24px;margin-bottom:14px">กรอบ 3 ปี — UTCC Marketing Build → Grow → Scale</h3>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th style="width:14%">ปี</th>
+            <th style="width:14%">Phase</th>
+            <th>ภารกิจหลัก</th>
+            <th style="width:18%">เป้า ROI</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="tbl-rotate">2567<br><span style="font-size:11px;color:var(--ink3);font-weight:400">ส.ค.67-ก.ค.68</span></td>
+            <td><span class="badge b-accent">BUILD</span></td>
+            <td>วาง Brand Book + CI ใหม่ · สร้าง In-house Digital Agency · ติดตั้ง AI &amp; MarTech Toolkit · กำหนด 4 Pillars · ปรับ Workflow และอนุมัติ — <em>เสร็จแล้ว</em></td>
+            <td class="tbl-num">Baseline (1.0×)</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">2568<br><span style="font-size:11px;color:var(--ink3);font-weight:400">ส.ค.68-ก.ค.69</span></td>
+            <td><span class="badge b-gold">GROW</span></td>
+            <td>Activate MAISON48 เต็มรูปแบบ · ขยาย Rattanamongkol ครอบคลุม 39 จังหวัด · เปิด Centralized Asset Library · ตั้ง Micro Campaign Tracking · เปิด Quarterly Pillar Campaign — <em>เพิ่งจบไป</em></td>
+            <td class="tbl-num">2.5×</td>
+          </tr>
+          <tr style="background:rgba(14,102,85,0.08)">
+            <td class="tbl-rotate" style="color:var(--teal)">2569<br><span style="font-size:11px;color:var(--ink3);font-weight:400">ส.ค.69-ก.ค.70</span></td>
+            <td><span class="badge b-teal">SCALE</span></td>
+            <td><strong>ปีนี้:</strong> JAR-ViS Behavioral Data Integration เต็มรูปแบบ · AI-Powered Personalization at Scale · QS Regional Ranking Push · UTCC เป็น Thought Leader ในภูมิภาค · CRM ลด CPA อย่างทบต้น</td>
+            <td class="tbl-num">3.8×</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- WHAT WAS BUILT / WHAT TO SCALE -->
+    <h3 class="section-h" style="font-size:20px;margin-top:32px;margin-bottom:16px">ตารางเชื่อม: ผลงานสะสม 2 ปี (2567-2568) → ภารกิจ Scale ปี 2569</h3>
+
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th style="width:28%">สิ่งที่สะสมมา (2567-2568)</th>
+            <th style="width:44%">ภารกิจ Scale ปี 2569</th>
+            <th style="width:28%">ผู้รับผิดชอบหลัก</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="tbl-rotate">Corporate Identity &amp; Brand Book ใหม่ (แทนของเดิม 12 ปี)</td>
+            <td>Brand Equity Index วัด ROI ของ Brand · Brand Asset เฉพาะกลุ่มครบทุกคณะ · ขยายสู่ International Branding (ภาษาอังกฤษ/จีน)</td>
+            <td>กองประชาสัมพันธ์ + ทุกคณะ</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">In-house Digital Agency · ลดค่าโฆษณา 3 เท่า · เวลาผลิต 1-2 วัน</td>
+            <td>ผลิตเนื้อหา Real-time แบบ AI-Assisted · Influencer Network เต็มรูปแบบ · เริ่ม Programmatic Advertising · ใช้ MAISON48 เป็น Production Powerhouse</td>
+            <td>กองการตลาด</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">AI &amp; MarTech Toolkit (Google Trends, TikTok Insights, Meta Ad Manager)</td>
+            <td>MarTech Stack เชื่อมต่อกับ JAR-ViS เต็มรูปแบบ · AI Personalization at Scale · Predictive Analytics สำหรับ TCAS71 · Automation 80% ของ Routine Tasks</td>
+            <td>กองการตลาด + IT</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">4 Pillars ภาพลักษณ์ (Happy / AI-First / Practice / International)</td>
+            <td>4 Pillars กลายเป็น Brand DNA · ใช้ในการสื่อสารทั้งภายในและต่างประเทศ · เริ่มต่อยอดสู่ Pillar ที่ 5 (เช่น Sustainability/SDG)</td>
+            <td>กองประชาสัมพันธ์ + กองการตลาด</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">TikTok +300% ใน 2 เดือน (Organic ไม่ใช้ Paid)</td>
+            <td>Multi-platform Native Content · Live Campaign Series · Creator Economy Strategy · เปิด UTCC Official Podcast</td>
+            <td>กองการตลาด</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">Centralized Communication Asset Library (เริ่มในปี 2567)</td>
+            <td>Asset Library พัฒนาเป็น AI-Powered Asset Generation · Search ภาษาธรรมชาติ · Auto-tagging · เชื่อมกับ MAISON48 Production</td>
+            <td>ฝ่ายฯ + IT</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">Micro Campaign Tracking (เริ่ม)</td>
+            <td>Predictive Dashboard ใช้ AI ทำนาย Conversion · เชื่อม JAR-ViS Behavioral Data · ROI ต่อแคมเปญ Real-time · Decision Support System สำหรับผู้บริหาร</td>
+            <td>กองการตลาด + กสร.</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">การปรับ Flow งาน ลดขั้นตอนอนุมัติ</td>
+            <td>SOP บังคับใช้ทั่วองค์กร · ต่อยอดเป็น Service Standard ของฝ่ายฯ · ใช้เป็นเกณฑ์ประเมิน</td>
+            <td>ฝ่ายฯ + สำนักอธิการบดี</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">ระบบตรวจสอบสองชั้น (ป้องกันทุจริต)</td>
+            <td>รวมกับ Project Management System · Audit Trail ครบทุกการตัดสินใจสำคัญ · Real-time Transparency Dashboard</td>
+            <td>ทุกกอง</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- WHAT WORKED, WHAT DIDN'T -->
+    <h3 class="section-h" style="font-size:20px;margin-top:36px;margin-bottom:16px">ผลสะสมปี 2567-2568 — สิ่งที่รักษาไว้ vs สิ่งที่ต้องยกระดับ</h3>
+    <div class="grid-2">
+      <div class="card card-green">
+        <div class="card-eyebrow">รักษาและยกระดับในปี 2569</div>
+        <div class="card-h">5 หมุดหมายความสำเร็จที่ต้องต่อยอด</div>
+        <div class="card-body">
+          <ul>
+            <li><strong>ยอดนักศึกษา +10% YoY ในปี 2567</strong> สวนทางเศรษฐกิจ — ต้องวิเคราะห์ว่าโตจากช่องไหน เพื่อทำซ้ำในปี 2569</li>
+            <li><strong>อัตรายืนยันสิทธิ์ &gt;70%</strong> — สูงกว่าค่าเฉลี่ยอุตสาหกรรม ต้องรักษากระบวนการ Nurturing</li>
+            <li><strong>TikTok +300% ใน 2 เดือน</strong> ไม่ใช้ Paid — บทเรียนสำคัญเรื่อง Organic Strategy</li>
+            <li><strong>ค่าโฆษณาออนไลน์ลด 3 เท่า</strong> — Cost efficiency จาก In-house ต้องเก็บเป็น Benchmark</li>
+            <li><strong>ยอดการมองเห็น +57%</strong> — โครงสร้างที่วางไว้ทำงานได้จริง</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card card-red">
+        <div class="card-eyebrow">ยกระดับในปี 2569</div>
+        <div class="card-h">4 ประเด็นเชิงระบบที่ต้องแก้ให้จบ</div>
+        <div class="card-body">
+          <ul>
+            <li><strong>ปริมาณงานเกินขีดกำลัง</strong> — คนกลุ่มเล็กแบกภาระเชิงยุทธศาสตร์</li>
+            <li><strong>อิทธิพลภายนอกทับซ้อนสายสั่งการ</strong> — ต้องมีกลไก Governance ชัดเจน</li>
+            <li><strong>Workflow ยังไม่มีระบบรองรับ</strong> — ติดต่อผ่าน LINE/Email ทำให้สื่อสารคลาดเคลื่อน</li>
+            <li><strong>บทบาทไม่ชัดในโครงการข้ามสายงาน</strong> — ตัดสินใจช้า เกิดความขัดแย้งไม่ตั้งใจ</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- DATA FROM 2569 -->
+    <h3 class="section-h" style="font-size:20px;margin-top:36px;margin-bottom:16px">ข้อมูลจริงสะสม — ฐานวางแผน TCAS71</h3>
+    <div class="card card-stripe">
+      <div class="card-body">
+        <p>ข้อมูล Geographic Intelligence Dashboard ที่ฝ่ายฯ ผลิตขึ้นเอง (โดยทีม In-house) สะสมข้อมูล TCAS69 (ปีการศึกษา 2568) เป็น Baseline สำหรับการวางแผน TCAS71 (ปีการศึกษา 2569)</p>
+        <div class="tbl-wrap" style="margin-top:14px;margin-bottom:0">
+          <table class="tbl">
+            <thead><tr><th>ตัวชี้วัด</th><th>UTCC TCAS69 (Baseline)</th><th>ความหมายเชิงกลยุทธ์สำหรับปี 2569</th></tr></thead>
+            <tbody>
+              <tr><td>หลักสูตรในระบบ TCAS</td><td class="tbl-num">48 หลักสูตร</td><td>ครอบคลุม Faculty หลักทุกสาย · ขยายหลักสูตร International ในปี 2569</td></tr>
+              <tr><td>โควต้าจริง (True Quota)</td><td class="tbl-num">4,985 ที่</td><td>ฐานในการวัด Demand Ratio · พิจารณาเพิ่มโควต้าหลักสูตรที่ Demand สูง</td></tr>
+              <tr><td>ผู้สมัคร R3</td><td class="tbl-num">2,349 คน</td><td>ปี 2569 เป้า 3,000+ · ใช้ AI Personalization เจาะกลุ่มเฉพาะ</td></tr>
+              <tr><td>ผู้ผ่าน R3</td><td class="tbl-num">545 คน</td><td>มาจาก 358 โรงเรียน · ใช้เป็น Targeting List · ต่อยอด Alumni Network ในโรงเรียนเหล่านี้</td></tr>
+              <tr><td>อันดับในเอกชน</td><td class="tbl-num">#3 / 27</td><td>ใกล้ ABAC / BU · เป้าปี 2569 = ขึ้น #2 ในกลุ่มเอกชน</td></tr>
+              <tr><td>Nursing Demand Ratio</td><td class="tbl-num">6.69×</td><td>หลักสูตรที่ผู้สมัครมากที่สุด · ใช้เป็น Anchor Marketing · เพิ่มโควต้าหากความสามารถรับรองได้</td></tr>
+              <tr><td>BLUE Regression Finding</td><td>is_private β = -2.332 (p&lt;.001)</td><td>เอกชนยังเสียเปรียบรัฐ · ต้องชดเชยด้วย Branding</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 3 — OBJECTIVES & KPI ═════════════ -->
+<section id="tab-objectives" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Objectives &amp; Key Results · AY 2569</div>
+    <h2 class="section-h">วัตถุประสงค์และตัวชี้วัดผลงาน</h2>
+    <p class="section-sub">5 วัตถุประสงค์ ครอบคลุมทั้งผลลัพธ์ทางการตลาด (ยอดนักศึกษา ภาพลักษณ์) ผลลัพธ์เชิงระบบ (กระบวนการ ทีม) และผลลัพธ์เชิงยุทธศาสตร์ (ความสามารถระยะยาว) ทุกตัวชี้วัดมีฐานเปรียบเทียบจากการสะสมในปี 2567-2568</p>
+    <div class="section-rule"></div>
+
+    <!-- OBJECTIVE 1 -->
+    <div class="card card-stripe">
+      <div class="card-eyebrow">วัตถุประสงค์ที่ 01 · Demand &amp; Enrollment</div>
+      <div class="card-h">เพิ่มยอดผู้สมัครและรักษาอัตราการยืนยันสิทธิ์</div>
+      <div class="card-body"><p>ต่อยอดจากผลปี 2567 (+10%) และปี 2568 ที่ขยายฐานต่างจังหวัดและต่างประเทศแล้ว · ปี 2569 (Scale) เป้าหมายคือเพิ่มอีก 15% ด้วย Personalization at Scale และการเก็บเกี่ยวผลตอบแทนจากการลงทุนสะสม</p></div>
+      <div class="tbl-wrap" style="margin-top:16px;margin-bottom:0">
+        <table class="tbl">
+          <thead><tr><th>KPI</th><th>ฐานสะสม (TCAS69-70)</th><th>เป้าปี 2569 (TCAS71)</th><th>วิธีวัด · ผู้รับผิดชอบ</th></tr></thead>
+          <tbody>
+            <tr><td>ยอดผู้สมัคร TCAS รวม</td><td class="tbl-num">2,349 → 2,700+</td><td class="tbl-num">3,100+ (+15%)</td><td>TCAS Mytcas Dashboard · กสร.</td></tr>
+            <tr><td>ผู้ผ่าน TCAS R3</td><td class="tbl-num">545 → 625+</td><td class="tbl-num">720+</td><td>ระบบรับสมัคร UTCC · กสร.</td></tr>
+            <tr><td>อัตราการยืนยันสิทธิ์</td><td class="tbl-num">≥75%</td><td class="tbl-num">≥78%</td><td>ระบบรับสมัคร UTCC · กสร.</td></tr>
+            <tr><td>ยอด ป.โท/เอก (16 หลักสูตร)</td><td class="tbl-num">+12% (ปี 2568)</td><td class="tbl-num">+18% YoY</td><td>บัณฑิตวิทยาลัย · กกต.</td></tr>
+            <tr><td>ยอดนักศึกษาต่างชาติ</td><td class="tbl-num">+20% (ปี 2568)</td><td class="tbl-num">+30% YoY</td><td>วิเทศสัมพันธ์ · กสร.</td></tr>
+            <tr><td>อันดับในกลุ่มเอกชน</td><td class="tbl-num">#3/27</td><td class="tbl-num">เป้า #2 ในกลุ่มเอกชน</td><td>TCAS Public Data · ฝ่ายฯ</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- OBJECTIVE 2 -->
+    <div class="card card-gold">
+      <div class="card-eyebrow">วัตถุประสงค์ที่ 02 · Brand &amp; Image</div>
+      <div class="card-h">ขยายภาพลักษณ์ผ่าน 4 Pillars และช่องทางดิจิทัล</div>
+      <div class="card-body"><p>4 Pillars (Happy/AI-First/Practice/International) อยู่ในทุกแคมเปญแล้ว · ปี 2569 ต้องยกระดับเป็น Brand DNA ระดับภูมิภาค · พิจารณาเพิ่ม Pillar ที่ 5 (Sustainability)</p></div>
+      <div class="tbl-wrap" style="margin-top:16px;margin-bottom:0">
+        <table class="tbl">
+          <thead><tr><th>KPI</th><th>ฐานสะสม 2567-2568</th><th>เป้าปี 2569</th><th>วิธีวัด</th></tr></thead>
+          <tbody>
+            <tr><td>TikTok Followers Growth (สะสม)</td><td class="tbl-num">+450% รวม</td><td class="tbl-num">+30% YoY (ฐานใหญ่)</td><td>TikTok Analytics</td></tr>
+            <tr><td>Instagram Reels Engagement</td><td class="tbl-num">เทียบเท่า TikTok (ปี 2568)</td><td class="tbl-num">+50% Engagement</td><td>Meta Business Suite</td></tr>
+            <tr><td>YouTube Shorts Views</td><td class="tbl-num">1M views/quarter</td><td class="tbl-num">2.5M views/quarter</td><td>YT Analytics</td></tr>
+            <tr><td>Brand Equity Index</td><td class="tbl-num">+25 pts (ปี 2568)</td><td class="tbl-num">+40 pts สะสม · เริ่มเทียบกับเอกชน Top 3</td><td>External Survey</td></tr>
+            <tr><td>ยอดการมองเห็นรวม</td><td class="tbl-num">+80% (ปี 2568)</td><td class="tbl-num">+120% YoY</td><td>Cross-platform Dashboard</td></tr>
+            <tr><td>Quarterly Pillar Campaign</td><td class="tbl-num">4 ครั้ง (ปี 2568)</td><td class="tbl-num">4 ครั้ง + International Edition 2 ครั้ง</td><td>กกต. + ปชส.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- OBJECTIVE 3 -->
+    <div class="card card-teal">
+      <div class="card-eyebrow">วัตถุประสงค์ที่ 03 · Systems &amp; Process</div>
+      <div class="card-h">เปลี่ยน "ความสำเร็จเฉพาะคน" เป็น "ระบบที่ทำซ้ำได้"</div>
+      <div class="card-body"><p>ระบบที่วางในปี 2568 (Asset Library, Tracking Dashboard, SOP) ต้องเข้าสู่ระดับ Advanced ในปี 2569 — เพิ่ม AI Layer, Predictive Analytics, และ Decision Support System สำหรับผู้บริหาร</p></div>
+      <div class="tbl-wrap" style="margin-top:16px;margin-bottom:0">
+        <table class="tbl">
+          <thead><tr><th>KPI</th><th>เป้าปี 2569</th><th>กำหนดเสร็จ</th></tr></thead>
+          <tbody>
+            <tr><td>Asset Library พัฒนาเป็น AI-Powered</td><td>Auto-tagging + Natural Language Search</td><td>ต.ค. 2569 (Q1)</td></tr>
+            <tr><td>Predictive Campaign Dashboard</td><td>AI ทำนาย Conversion ก่อน 14 วัน</td><td>ธ.ค. 2569 (Q2)</td></tr>
+            <tr><td>SOP บังคับใช้ทั่วองค์กร</td><td>ใช้เป็นเกณฑ์ประเมิน</td><td>ธ.ค. 2569 (Q2)</td></tr>
+            <tr><td>Project Management System (MS Teams + Tools)</td><td>Real-time Transparency Dashboard</td><td>ส.ค. 2569 (Q1)</td></tr>
+            <tr><td>Cross-functional Excellence Framework</td><td>ใช้กับโครงการระดับมหาวิทยาลัย</td><td>Q1 ตลอดปี</td></tr>
+            <tr><td>Multi-touch Attribution + Predictive ROI</td><td>เชื่อม JAR-ViS Behavioral Data</td><td>พ.ย. 2569 (Q2)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- OBJECTIVE 4 -->
+    <div class="card card-plum">
+      <div class="card-eyebrow">วัตถุประสงค์ที่ 04 · People &amp; Culture</div>
+      <div class="card-h">รักษาคนเก่ง สร้างคนรุ่นใหม่ ขยายฐานทีม</div>
+      <div class="card-body"><p>ระบบ Compensation + Career Path + Mentorship ที่เริ่มในปี 2568 ต้องเข้าสู่ Cycle ที่ 2 ในปี 2569 · สร้าง Leadership Pipeline สำหรับ Succession Planning</p></div>
+      <div class="tbl-wrap" style="margin-top:16px;margin-bottom:0">
+        <table class="tbl">
+          <thead><tr><th>KPI</th><th>เป้าปี 2568</th><th>วิธีวัด</th></tr></thead>
+          <tbody>
+            <tr><td>Retention Rate ของบุคลากรหลัก</td><td class="tbl-num">≥92%</td><td>HR Annual Review</td></tr>
+            <tr><td>Performance-Based Salary Review Cycle 2</td><td>ใช้รอบที่สอง + ปรับ Framework จาก Lessons Learned</td><td>ก.พ. 2570</td></tr>
+            <tr><td>Mentorship Program Cycle 2</td><td>เริ่ม Mentor-of-Mentors Track</td><td>เริ่ม Q1</td></tr>
+            <tr><td>Career Path ปฏิบัติจริง + Promotion Cycle</td><td>เปิดเวที Career Conversation 2 รอบ</td><td>Q3 (ม.ค.-มี.ค. 70)</td></tr>
+            <tr><td>Advanced AI/MarTech Training</td><td>4 ครั้ง/ปี · ระดับ Advanced</td><td>รายไตรมาส</td></tr>
+            <tr><td>Leadership Pipeline (Succession Planning)</td><td>ระบุ Successor สำหรับ Key Position</td><td>Q3-Q4</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- OBJECTIVE 5 -->
+    <div class="card card-red">
+      <div class="card-eyebrow">วัตถุประสงค์ที่ 05 · ROI &amp; Efficiency</div>
+      <div class="card-h">วัด ROI ของทุกแคมเปญและทุกการลงทุน</div>
+      <div class="card-body"><p>ปี 2569 (Scale) คือปีที่ ROI ต้องชี้วัดได้แบบ Real-time และ CPA ต้องลดลงอย่างชัดเจน จากการที่ MarTech และ JAR-ViS เริ่มทำงานเต็มรูปแบบ · งบที่ใช้ต้องสร้างผลตอบแทนต่อบาทมากขึ้นเรื่อย ๆ</p></div>
+      <div class="tbl-wrap" style="margin-top:16px;margin-bottom:0">
+        <table class="tbl">
+          <thead><tr><th>KPI</th><th>ฐาน 2567</th><th>ปี 2568 (Grow)</th><th>เป้าปี 2569 (Scale)</th></tr></thead>
+          <tbody>
+            <tr><td>Digital Marketing ROI</td><td class="tbl-num">1.0×</td><td class="tbl-num">2.5×</td><td class="tbl-num"><strong>3.8×</strong></td></tr>
+            <tr><td>Cost per Acquisition (CPA) สะสม</td><td class="tbl-num">baseline</td><td class="tbl-num">-15%</td><td class="tbl-num"><strong>-30%</strong></td></tr>
+            <tr><td>Cost per Enrolled Student</td><td class="tbl-num">~2,200 บาท</td><td class="tbl-num">~1,800 บาท</td><td class="tbl-num"><strong>~1,500 บาท</strong></td></tr>
+            <tr><td>งบประมาณรวม</td><td class="tbl-num">22,235,219</td><td class="tbl-num">19,772,710 (-12.4%)</td><td class="tbl-num">~20M (ผลตอบแทนเพิ่ม)</td></tr>
+            <tr><td>Marketing-Influenced Enrollment %</td><td class="tbl-num">ยังไม่วัด</td><td class="tbl-num">วัดเริ่มต้น</td><td class="tbl-num"><strong>&gt;60%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 4 — STRATEGY 4 PILLARS ═════════════ -->
+<section id="tab-strategy" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Strategic Pillars · AY 2569</div>
+    <h2 class="section-h">กลยุทธ์ 4 เสา</h2>
+    <p class="section-sub">โครงสร้างกลยุทธ์ของปีนี้แตกออกเป็น 4 เสาหลัก สอดคล้องกับ 4 Pillars ภาพลักษณ์ และเชื่อมโยงตรงกับยุทธศาสตร์มหาวิทยาลัย 1.3 / 1.3.1 / 1.4 / 1.4.7 · ปีนี้เป็นปี Scale ทุกเสาต้องยกระดับจากที่ทำในปี 2568</p>
+    <div class="section-rule"></div>
+
+    <!-- STRATEGY 1 -->
+    <div class="card card-stripe">
+      <div class="card-eyebrow">เสาที่ 01 · Demand Generation &amp; Pipeline</div>
+      <div class="card-h">สร้าง Pipeline ผู้สมัครคุณภาพให้กว้างและลึกกว่าเดิม</div>
+      <div class="card-body">
+        <p><strong>หลักคิด:</strong> ปี 2567 +10% · ปี 2568 +15% · ปี 2569 ต้องเพิ่มอีก 15% บนฐานที่ใหญ่ขึ้น โดยใช้ Personalization และ Data-Driven Targeting แทนการขยายเชิงพื้นที่อย่างเดียว · ขยายฐาน International เป็นกลยุทธ์รอง</p>
+        <p><strong>โครงการสำคัญ (ต่อยอดและ Scale จากปี 2568):</strong></p>
+        <ul>
+          <li><strong>สานสัมพันธ์ Roadshow 39+ จังหวัด</strong> · ต่อยอดจากปี 2568 · เชื่อมกับโครงการ Rattanamongkol และ AI Lead Scoring</li>
+          <li><strong>ตลาดต่างจังหวัด (กสร.)</strong> · ต่อยอดจากปี 2568 (654,000 บาท) · ปี 2569 เพิ่มเขตภาคเหนือ + ภาคตะวันตก</li>
+          <li><strong>Saleforce CRM (ต่อยอดจากปี 2568)</strong> · เพิ่ม AI Lead Scoring · Predictive Conversion Model · Personalization Engine</li>
+          <li><strong>นิทรรศการต่างประเทศ Wave 1 (ต.ค. 69)</strong> · ขยาย Market ใหม่ · เพิ่ม China Southern Region</li>
+          <li><strong>นิทรรศการต่างประเทศ Wave 2 (ก.พ.-มี.ค. 70)</strong> · เพิ่ม Singapore + Kuala Lumpur สำหรับ Postgraduate</li>
+          <li><strong>GS Advertising Plan Scale Edition</strong> · งบสูงขึ้นเล็กน้อยจาก 285K · ใช้ AI Personalization · ROI เป้า 150×+ / CPS &lt;1,500 บาท</li>
+          <li><strong>ตลาดกรุงเทพฯและปริมณฑล (ต่อยอด)</strong> · เน้น Hybrid Online-Offline · ใช้ Programmatic Advertising</li>
+        </ul>
+        <p><strong>ตัวชี้วัดเสาที่ 1:</strong> ผู้สมัคร TCAS71 = 3,100+ · ผู้ผ่าน R3 = 720+ · ยืนยันสิทธิ์ ≥78% · อันดับเอกชน #2</p>
+      </div>
+    </div>
+
+    <!-- STRATEGY 2 -->
+    <div class="card card-gold">
+      <div class="card-eyebrow">เสาที่ 02 · Brand &amp; Image Amplification</div>
+      <div class="card-h">ขยายภาพลักษณ์ผ่าน 4 Pillars อย่างเป็นระบบ</div>
+      <div class="card-body">
+        <p><strong>หลักคิด:</strong> 4 Pillars อยู่ในทุกแคมเปญแล้ว ปี 2569 ต้องยกระดับเป็น Brand DNA ระดับภูมิภาค (อาเซียน) · เริ่มวางรากฐาน QS Regional Ranking</p>
+        <p><strong>โครงการสำคัญพร้อมงบประมาณจริง:</strong></p>
+        <ul>
+          <li><strong>UTCC Open House 2027 (พ.ย. 69)</strong> · Hero Campaign ของปี · เพิ่ม International Edition · ใช้ AI Personalization สำหรับ Lead Capture</li>
+          <li><strong>UTCC Dance Contest No.10 (ก.พ. 70)</strong> · Happy Pillar · ครบรอบ 10 ปี · Anniversary Special</li>
+          <li><strong>แคมป์เด็กหัวการค้าปีที่ 14 (ต.ค. 69)</strong> · Practice Pillar · ขยายเป็น Hybrid Camp</li>
+          <li><strong>Mini Open House 2571 (มี.ค. 70)</strong> · Brand reinforcement · Mid-cycle Touchpoint</li>
+          <li><strong>Pride Month 2571 (พ.ค.-มิ.ย. 70)</strong> · Happy Pillar (Diversity) · ขยายเป็น Multi-week Campaign</li>
+          <li><strong>Dek-D TCAS Fair (ต.ค. 69)</strong> · ใช้ AI สำหรับ Real-time Lead Qualification</li>
+          <li><strong>อว.แฟร์ 2570 (ส.ค. 69)</strong> · เน้น Innovation Showcase</li>
+          <li><strong>ตลาดนัดหลักสูตร 7+ ครั้ง</strong> · เพิ่ม Online Hybrid 2 ครั้ง</li>
+          <li><strong>UTCC Networking Day 2027 (มิ.ย. 70)</strong> · Corporate Open House by Faculty + International Edition · Practice + International Pillar</li>
+          <li><strong>Quarterly Pillar Campaign 4 ครั้ง</strong> · ใช้งบจาก กกต. + ปชส. ร่วม</li>
+        </ul>
+        <p><strong>ตัวชี้วัดเสาที่ 2:</strong> Brand Equity Index +40 pts สะสม · Cross-platform Visibility +120% YoY · QS Ranking Submission · International Edition Campaign 2 ครั้ง</p>
+      </div>
+    </div>
+
+    <!-- STRATEGY 3 -->
+    <div class="card card-teal">
+      <div class="card-eyebrow">เสาที่ 03 · MarTech &amp; AI Operations</div>
+      <div class="card-h">ขยาย Digital Agency เป็น MarTech Powerhouse</div>
+      <div class="card-body">
+        <p><strong>หลักคิด:</strong> MarTech Stack ติดตั้งครบในปี 2568 · ปี 2569 ต้องเชื่อม JAR-ViS Behavioral Data เข้ามาเต็มรูปแบบ · AI-Powered Personalization at Scale · Predictive Analytics ต้องเริ่มใช้จริง</p>
+        <p><strong>โครงการสำคัญ:</strong></p>
+        <ul>
+          <li><strong>MAISON48 ทำงานเต็มกำลัง</strong> · เป็น Production Powerhouse + R&amp;D Lab · ทดสอบเทคโนโลยี Cutting-edge ก่อนนำมาใช้ใน UTCC</li>
+          <li><strong>MarTech Stack เชื่อมกับ JAR-ViS เต็มรูปแบบ</strong> · CRM + CDP + Behavioral Data ทำงานเป็น Ecosystem เดียว</li>
+          <li><strong>Asset Library AI-Powered</strong> · Auto-tagging + Natural Language Search + AI Asset Generation · ทำงานเต็มรูปแบบ</li>
+          <li><strong>Predictive Campaign Dashboard</strong> · AI ทำนาย Conversion · Real-time Optimization · ทำงานเต็มรูปแบบ Q1</li>
+          <li><strong>AI Agent System</strong> · ต่อยอดจาก Prompt Library · ทำงานแบบ Multi-step Reasoning · ลดเวลาผลิตอีก 30%</li>
+          <li><strong>Multi-touch Attribution + Predictive ROI</strong> · ใช้เป็น Decision Support สำหรับผู้บริหารทุกการลงทุน</li>
+          <li><strong>JAR-ViS Behavioral Data ใช้จริง</strong> · เชื่อมข้อมูลจาก Smart Kiosk + AI Interface + Analytics Dashboard กับการตลาด · Personalization at Scale</li>
+          <li><strong>Geographic Intelligence Dashboard 2.0</strong> · สะสมข้อมูล 3 ปี TCAS69-71 · Predictive Geographic Model</li>
+        </ul>
+        <p><strong>ตัวชี้วัดเสาที่ 3:</strong> Digital ROI 3.8× · CPA -30% (สะสม) · JAR-ViS Behavioral Data ใช้จริงในการ Targeting · Predictive Model Accuracy &gt;80%</p>
+      </div>
+    </div>
+
+    <!-- STRATEGY 4 -->
+    <div class="card card-plum">
+      <div class="card-eyebrow">เสาที่ 04 · People &amp; Governance</div>
+      <div class="card-h">วางระบบคน วัฒนธรรม และธรรมาภิบาล</div>
+      <div class="card-body">
+        <p><strong>หลักคิด:</strong> ระบบ Compensation + Career Path + SOP ที่วางในปี 2568 ต้องเข้าสู่ Cycle ที่ 2 ในปี 2569 · เริ่มต้น Leadership Pipeline เพื่อ Succession Planning · ใช้บทเรียนจาก Cycle แรกมาปรับปรุง</p>
+        <p><strong>โครงการสำคัญ:</strong></p>
+        <ul>
+          <li><strong>Performance-Based Compensation Cycle 2</strong> · ปรับ Framework · ใช้รอบที่ 2 ก.พ. 70 · เพิ่ม Long-term Incentive</li>
+          <li><strong>Career Path ปฏิบัติจริง</strong> · เริ่ม Promotion Cycle ครั้งแรก · Career Conversation 2 รอบ/ปี</li>
+          <li><strong>Mentor-of-Mentors + Leadership Pipeline</strong> · ระบุ Successor สำหรับ Key Position ทุกตำแหน่ง</li>
+          <li><strong>Advanced Training 4 ครั้ง/ปี + External Certification</strong> · ระดับ Advanced · เริ่ม International Conference Sponsorship</li>
+          <li><strong>SOP บังคับใช้ทั่วองค์กร</strong> · ใช้เป็นเกณฑ์ประเมิน · ทบทวนทุก 6 เดือน</li>
+          <li><strong>Cross-functional Excellence Framework</strong> · ใช้กับโครงการระดับมหาวิทยาลัย · มี AI Assistant ช่วยติดตาม</li>
+          <li><strong>Succession Planning Document</strong> · ระบุ Successor ทุก Key Position · External Mentor Program</li>
+          <li><strong>UTCC LINE OA Admin SOP</strong> · เริ่มจากปี 2567 · ขยายและทำให้เป็นทางการ</li>
+        </ul>
+        <p><strong>ตัวชี้วัดเสาที่ 4:</strong> Retention ≥92% · Compensation Cycle 2 · ระบุ Successor สำหรับ Key Position ทุกตำแหน่ง · Mentor-of-Mentors Track เริ่มทำงาน</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 5 — ROADMAP ═════════════ -->
+<section id="tab-roadmap" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Quarterly Roadmap · Aug 2569 – Jul 2570</div>
+    <h2 class="section-h">Roadmap รายไตรมาส (ปี Scale)</h2>
+    <p class="section-sub">แบ่งเป็น 4 ไตรมาสตามปฏิทินการศึกษา 2569 · ปีนี้เป็นปี Scale ทุกกิจกรรมหลักจากปี 2568 จะได้รับการต่อยอดและเพิ่มมิติ AI/Personalization · พร้อม Setup สำหรับปี 2570 (Beyond)</p>
+    <div class="section-rule"></div>
+
+    <div class="timeline">
+
+      <!-- Q1 -->
+      <div class="tl-item">
+        <div class="tl-q">Q1 · สิงหาคม – ตุลาคม 2569</div>
+        <div class="tl-h">Scale Foundation Quarter — เปิดฤดูกาล TCAS71 ด้วยระบบที่ทรงพลังขึ้น</div>
+        <div class="tl-body">
+          <p><strong>โครงการเดินหน้า:</strong></p>
+          <ul>
+            <li><strong>ส.ค. 69:</strong> อว.แฟร์ 2570 · เริ่มฤดูกาลรับสมัคร TCAS71</li>
+            <li><strong>ส.ค. 69:</strong> Project Management System (MS Teams + Tools) ครบ Real-time Transparency Dashboard</li>
+            <li><strong>ก.ย. 69:</strong> Predictive Campaign Dashboard เริ่มทำงาน · AI ทำนาย Conversion ก่อน 14 วัน</li>
+            <li><strong>ก.ย.-ต.ค. 69:</strong> ตลาดนัดหลักสูตร 7+ ครั้ง · ขยายไป Online Hybrid</li>
+            <li><strong>ต.ค. 69:</strong> Dek-D TCAS Fair · ใช้ AI Personalization สำหรับ Lead Capture</li>
+            <li><strong>ต.ค. 69:</strong> แคมป์เด็กหัวการค้าปีที่ 14 · Practice Pillar Campaign #1</li>
+            <li><strong>ต.ค. 69:</strong> นิทรรศการต่างประเทศ Wave 1 · ขยายตลาด</li>
+            <li><strong>ต.ค. 69:</strong> Asset Library พัฒนาเป็น AI-Powered · Auto-tagging + Natural Language Search</li>
+          </ul>
+          <p><strong>งานระบบ:</strong> Leadership Pipeline Mapping · Mentorship Cycle 2 เริ่ม · ทบทวน Compensation Framework จากบทเรียน Cycle 1</p>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="tl-item gold">
+        <div class="tl-q">Q2 · พฤศจิกายน 2569 – มกราคม 2570</div>
+        <div class="tl-h">Scale Activation Quarter — แคมเปญใหญ่ที่ขับเคลื่อนด้วย AI</div>
+        <div class="tl-body">
+          <p><strong>โครงการเดินหน้า:</strong></p>
+          <ul>
+            <li><strong>พ.ย. 69:</strong> UTCC Open House 2027 · <em>Hero Campaign ของปี</em> · เพิ่ม International Edition</li>
+            <li><strong>พ.ย. 69:</strong> Multi-touch Attribution + Predictive ROI ใช้งานเต็มรูปแบบ</li>
+            <li><strong>พ.ย. 69:</strong> AI-First Pillar Campaign · เปิดผลงาน AI-Powered Education ที่จับต้องได้</li>
+            <li><strong>ธ.ค. 69:</strong> SOP บังคับใช้ทั่วองค์กร · ใช้เป็นเกณฑ์ประเมิน</li>
+            <li><strong>ธ.ค. 69:</strong> Asset Library Integration กับ MAISON48 Production Pipeline</li>
+            <li><strong>ม.ค. 70:</strong> Brand Equity Audit ครั้งที่ 3 · เปรียบเทียบกับเอกชน Top 3</li>
+            <li><strong>ม.ค. 70:</strong> Programmatic Advertising เริ่มทำงาน · ลด CPA อย่างชัดเจน</li>
+          </ul>
+          <p><strong>งานคน:</strong> Mentor-of-Mentors Track เริ่ม · ระบุ Successor สำหรับ Key Position</p>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="tl-item teal">
+        <div class="tl-q">Q3 · กุมภาพันธ์ – เมษายน 2570</div>
+        <div class="tl-h">Scale Conversion Quarter — TCAS71 + Cycle 2 ของระบบคน</div>
+        <div class="tl-body">
+          <p><strong>โครงการเดินหน้า:</strong></p>
+          <ul>
+            <li><strong>ก.พ. 70:</strong> UTCC Dance Contest No.10 · Happy Pillar Campaign · ครบรอบ 10 ปี</li>
+            <li><strong>ก.พ. 70:</strong> <strong>Performance-Based Salary Review Cycle 2</strong> · ปรับ Framework จากบทเรียน Cycle 1</li>
+            <li><strong>ก.พ.-มี.ค. 70:</strong> นิทรรศการต่างประเทศ Wave 2 · เพิ่ม market ใหม่</li>
+            <li><strong>ก.พ. 70:</strong> TCAS71 Conversion Campaign · AI-Powered Personalization at Scale · JAR-ViS Behavioral Data ใช้จริง</li>
+            <li><strong>มี.ค. 70:</strong> Mini Open House 2571</li>
+            <li><strong>มี.ค. 70:</strong> Career Conversation รอบที่ 2 · International Pillar Campaign</li>
+            <li><strong>เม.ย. 70:</strong> เริ่มเตรียม UTCC Networking Day 2027 · ขยาย Corporate Partners</li>
+            <li><strong>เม.ย. 70:</strong> เริ่มกระบวนการ QS Regional Ranking Submission</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="tl-item plum">
+        <div class="tl-q">Q4 · พฤษภาคม – กรกฎาคม 2570</div>
+        <div class="tl-h">Scale Harvest Quarter — เก็บเกี่ยวผลตอบแทนแบบทบต้น</div>
+        <div class="tl-body">
+          <p><strong>โครงการเดินหน้า:</strong></p>
+          <ul>
+            <li><strong>พ.ค.-มิ.ย. 70:</strong> Pride Month 2571 · Happy Pillar Diversity Campaign</li>
+            <li><strong>พ.ค. 70:</strong> ยืนยันบริษัทพันธมิตรเข้าร่วม Networking Day · ขยายกลุ่ม International Partners</li>
+            <li><strong>มิ.ย. 70:</strong> <strong>UTCC Networking Day 2027</strong> · Corporate Open House by Faculty + International Edition</li>
+            <li><strong>มิ.ย. 70:</strong> First Meet 2027 · ต้อนรับนักศึกษาใหม่ TCAS71</li>
+            <li><strong>มิ.ย. 70:</strong> Annual Brand Equity Survey · ผลลัพธ์การ Scale 3 ปี</li>
+            <li><strong>ก.ค. 70:</strong> Annual ROI &amp; Attribution Report · พิสูจน์ 3.8× ROI</li>
+            <li><strong>ก.ค. 70:</strong> เริ่มออกแบบกรอบ 3 ปีถัดไป (2570-2572) · Beyond Scale</li>
+            <li><strong>ก.ค. 70:</strong> วางแผนงบประมาณปี 2571 · ใช้ข้อมูลสะสม 3 ปีเป็นฐาน</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 6 — BUDGET ═════════════ -->
+<section id="tab-budget" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Budget Plan · Fiscal Year 2570</div>
+    <h2 class="section-h">งบประมาณคำขอปี 2570</h2>
+    <p class="section-sub">ต่อยอดจากงบปี 2569 (19,772,710 บาท · ลดจากปี 2568 12.4%) · ปีนี้คาดการณ์งบประมาณใกล้เคียง 20M บาท พร้อมผลตอบแทนต่อบาทที่สูงขึ้นจากการ Scale · แบ่งเป็น 4 หน่วยงานหลัก</p>
+    <div class="section-rule"></div>
+
+    <!-- BY UNIT -->
+    <h3 class="section-h" style="font-size:20px;margin-top:20px;margin-bottom:16px">งบประมาณแยกตามหน่วยงาน</h3>
+
+    <div class="budget-row" style="background:linear-gradient(90deg,#fef9e7 0%,#ffffff 60%)">
+      <div class="budget-name">กองส่งเสริมการรับนักศึกษา (กสร.)</div>
+      <div class="budget-desc">ตลาดต่างจังหวัด · ศูนย์รับสมัคร · Saleforce · นิทรรศการต่างประเทศ · กิจกรรมสัมมนาต่างประเทศ</div>
+      <div class="budget-amt">6,873,590</div>
+      <div class="budget-pct">34.8% ของรวม</div>
+    </div>
+
+    <div class="budget-row">
+      <div class="budget-name">กองประชาสัมพันธ์ (ปชส.)</div>
+      <div class="budget-desc">งบดำเนินงาน 5,412,500 · ครุภัณฑ์ 954,000 · IT 613,550</div>
+      <div class="budget-amt">6,980,050</div>
+      <div class="budget-pct">35.3% ของรวม</div>
+    </div>
+
+    <div class="budget-row">
+      <div class="budget-name">กองการตลาด (กกต.)</div>
+      <div class="budget-desc">แคมเปญ Digital · กิจกรรม Brand · งบดำเนินงาน · ครุภัณฑ์ Production</div>
+      <div class="budget-amt">~3,139,070</div>
+      <div class="budget-pct">15.9% ของรวม</div>
+    </div>
+
+    <div class="budget-row">
+      <div class="budget-name">ฝ่ายสื่อสารการตลาด (ฝ่ายฯ)</div>
+      <div class="budget-desc">โครงการ Roadshow 1,265,300 · งบดำเนินงาน 1,514,700</div>
+      <div class="budget-amt">2,780,000</div>
+      <div class="budget-pct">14.0% ของรวม</div>
+    </div>
+
+    <!-- KEY PROJECTS -->
+    <h3 class="section-h" style="font-size:20px;margin-top:36px;margin-bottom:16px">โครงการสำคัญ (Top 10) ตามงบประมาณ — เทียบสะสม</h3>
+
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th style="width:6%">#</th>
+            <th style="width:36%">โครงการ</th>
+            <th style="width:14%">ช่วงเวลา</th>
+            <th style="width:14%">งบ 2568</th>
+            <th style="width:14%">งบ 2569 (สะสม)</th>
+            <th style="width:16%">หน่วยงาน</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td class="tbl-rotate">โครงการ PR Roadshow (ฝ่าย)</td><td>ตลอดปี</td><td class="tbl-num">0</td><td class="tbl-num">1,265,300</td><td>ฝ่ายฯ + กสร.</td></tr>
+          <tr><td>2</td><td class="tbl-rotate">Saleforce ตลาดต่างจังหวัด (ใหม่)</td><td>ตลอดปี</td><td class="tbl-num">0</td><td class="tbl-num">1,063,000</td><td>กสร.</td></tr>
+          <tr><td>3</td><td class="tbl-rotate">กิจกรรมสัมมนาต่างประเทศ</td><td>ตลอดปี</td><td class="tbl-num">722,250</td><td class="tbl-num">1,000,000</td><td>กสร.</td></tr>
+          <tr><td>4</td><td class="tbl-rotate">นิทรรศการต่างประเทศ Bali+Jakarta+Vietnam</td><td>ก.พ.-มี.ค. 69</td><td class="tbl-num">748,200</td><td class="tbl-num">958,080</td><td>กสร.</td></tr>
+          <tr><td>5</td><td class="tbl-rotate">ตลาดกรุงเทพฯและปริมณฑล</td><td>ตลอดปี</td><td class="tbl-num">515,105</td><td class="tbl-num">954,800</td><td>กสร.</td></tr>
+          <tr><td>6</td><td class="tbl-rotate">นิทรรศการต่างประเทศ UAE+Jakarta+Vietnam</td><td>ต.ค. 68</td><td class="tbl-num">459,350</td><td class="tbl-num">938,080</td><td>กสร.</td></tr>
+          <tr><td>7</td><td class="tbl-rotate">ตลาดต่างจังหวัด (กสร.)</td><td>ตลอดปี</td><td class="tbl-num">361,311</td><td class="tbl-num">654,000</td><td>กสร.</td></tr>
+          <tr><td>8</td><td class="tbl-rotate">UTCC Open House 2026</td><td>พ.ย. 68</td><td class="tbl-num">468,673</td><td class="tbl-num">511,260</td><td>กกต. + ปชส.</td></tr>
+          <tr><td>9</td><td class="tbl-rotate">แคมป์เด็กหัวการค้า ปีที่ 13</td><td>ต.ค. 68</td><td class="tbl-num">341,594</td><td class="tbl-num">313,489</td><td>กกต.</td></tr>
+          <tr><td>10</td><td class="tbl-rotate">Dek-D TCAS Fair</td><td>ต.ค. 68</td><td class="tbl-num">304,822</td><td class="tbl-num">304,822</td><td>กสร.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- BUDGET CHANGES -->
+    <h3 class="section-h" style="font-size:20px;margin-top:36px;margin-bottom:16px">แนวโน้มการใช้งบจาก 2568 → 2569 → 2570</h3>
+    <div class="grid-2">
+      <div class="card card-green">
+        <div class="card-eyebrow">งบที่ลดได้จากปี 2568 → 2569</div>
+        <div class="card-h">รวม -2,462,509 บาท (-12.4%)</div>
+        <div class="card-body">
+          <p>การลดงบสะท้อนว่าระบบที่สร้างในปี 2567 และเริ่มใช้ในปี 2568 ทำงานได้จริง:</p>
+          <ul>
+            <li>ปชส. ลดจาก 9,083,600 → 6,980,050 (-23.2%)</li>
+            <li>ฝ่ายฯ ลดจาก 3,006,000 → 2,780,000 (-7.5%)</li>
+            <li>ค่า Agency จากภายนอกลด 3 เท่า (ตามรายงาน 2567)</li>
+            <li>เวลาผลิต Content จาก 3-5 วัน → 1-2 วัน</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card card-gold">
+        <div class="card-eyebrow">การลงทุนสะสมที่ต้องรักษาในปี 2570</div>
+        <div class="card-h">โครงสร้างใหม่จาก Year 2 → ฐาน Year 3 (Scale)</div>
+        <div class="card-body">
+          <p>ปี 2570 (Scale) ต้องรักษาการลงทุนสำคัญที่เริ่มในปี 2569:</p>
+          <ul>
+            <li>กสร. เพิ่มจาก 5,054,574 → 6,873,590 (+36.0%)</li>
+            <li>Roadshow ใหม่ 1,265,300 บาท (เริ่มจากศูนย์)</li>
+            <li>Saleforce CRM 1,063,000 บาท (ระบบใหม่)</li>
+            <li>ขยาย Bangkok + ต่างจังหวัด + ต่างประเทศ พร้อมกัน</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 7 — SOLUTIONS TO 4 PROBLEMS ═════════════ -->
+<section id="tab-solutions" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Problem → Solution Mapping</div>
+    <h2 class="section-h">แก้ปัญหา 4 ประการจากรายงานปี 2567</h2>
+    <p class="section-sub">ในรายงานปี 2567 ระบุปัญหาหลัก 4 ประการ แผนปี 2568 ต้องตอบปัญหาเหล่านี้อย่างเป็นรูปธรรม ไม่ใช่แค่กล่าวถึง</p>
+    <div class="section-rule"></div>
+
+    <!-- PROBLEM 1 -->
+    <div class="pa-block">
+      <div class="pa-prob">
+        <div class="pa-prob-lbl">ปัญหาที่ 01 จากรายงานปี 2567</div>
+        <div class="pa-prob-text">ปริมาณงานเกินขีดกำลัง — บุคลากรกลุ่มเล็กแบกภาระเชิงยุทธศาสตร์</div>
+      </div>
+      <div class="pa-ans">
+        <div class="pa-ans-lbl">แผนแก้ไขปี 2569 — มี Execution ที่จับต้องได้</div>
+        <div class="pa-ans-text">
+          <p><strong>1) ขยายทีมต่อเนื่อง (Q1-Q2):</strong> ปี 2568 เปิดตำแหน่งใหม่ใน 3 กอง · ปี 2569 ต้องเพิ่ม Senior-level talent (Performance Marketing Manager, Data Scientist, AI Content Strategist) · ขออนุมัติงบประมาณบุคคลผ่านงบดำเนินงาน ปชส. + ฝ่ายฯ</p>
+          <p><strong>2) AI &amp; Automation ระดับ Advanced (Q1):</strong> Internal Prompt Library ที่สร้างในปี 2568 ต่อยอดเป็น AI Agent System · Automated Content Pipeline 80% · AI-Generated Image at Scale · ลดเวลาผลิต Content เพิ่มอีก 30%</p>
+          <p><strong>3) Mentorship Cycle 2 (Q1):</strong> เริ่ม Mentor-of-Mentors Track · ขยายเป็น Cross-divisional Mentorship · เตรียมคนรุ่นต่อไปสำหรับตำแหน่งหัวหน้ากอง</p>
+          <p><strong>4) Performance-Based Compensation Cycle 2 (ใช้รอบที่ 2 ก.พ. 70):</strong> ปรับ Framework จากบทเรียน Cycle 1 · ขยาย Bonus Tier · เพิ่ม Long-term Incentive สำหรับ Top Performer</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROBLEM 2 -->
+    <div class="pa-block">
+      <div class="pa-prob">
+        <div class="pa-prob-lbl">ปัญหาที่ 02 จากรายงานปี 2567</div>
+        <div class="pa-prob-text">อิทธิพลภายนอกทับซ้อนสายสั่งการ — ความคาดหวังจากภายนอกทำให้ทีมลังเล</div>
+      </div>
+      <div class="pa-ans">
+        <div class="pa-ans-lbl">แผนแก้ไขปี 2569 — มี Execution ที่จับต้องได้</div>
+        <div class="pa-ans-text">
+          <p><strong>1) Governance Framework บังคับใช้เต็มรูปแบบ:</strong> ประกาศมหาวิทยาลัยที่ออกในปี 2568 ต้องบังคับใช้ทั่วองค์กรในปี 2569 · มี KPI ของผู้บริหารคณะวิชาเกี่ยวข้องด้วย</p>
+          <p><strong>2) Single Point of Contact Digital System:</strong> ระบบรับ Request อัตโนมัติ · ติดตามได้ Real-time · ลดการติดต่อนอกระบบ</p>
+          <p><strong>3) Escalation Matrix Advanced:</strong> ต่อยอดจาก SOP Dashboard ปี 2567 · เพิ่มกรณีศึกษาจากปี 2568 · ใช้ AI ช่วย Triage เคสเบื้องต้น</p>
+          <p><strong>4) Crisis Communication System:</strong> ทำเป็น Playbook ที่ทบทวนทุก 6 เดือน · มี Simulated Crisis Drill อย่างน้อยปีละครั้ง</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROBLEM 3 -->
+    <div class="pa-block">
+      <div class="pa-prob">
+        <div class="pa-prob-lbl">ปัญหาที่ 03 จากรายงานปี 2567</div>
+        <div class="pa-prob-text">Workflow ไม่มีระบบรองรับ — ติดต่อผ่าน LINE/Email ทำให้สื่อสารคลาดเคลื่อน</div>
+      </div>
+      <div class="pa-ans">
+        <div class="pa-ans-lbl">แผนแก้ไขปี 2569 — มี Execution ที่จับต้องได้</div>
+        <div class="pa-ans-text">
+          <p><strong>1) Project Management System ระดับ Advanced:</strong> MS Teams ที่ใช้ในปี 2568 ต่อยอดด้วย Project Management Tools (เช่น Asana/Monday) · เชื่อมกับ Calendar และ Asset Library</p>
+          <p><strong>2) Predictive Timeline Management:</strong> AI ช่วยทำนาย Bottleneck · แจ้งเตือนก่อนเกิดความล่าช้า · เรียนรู้จาก Historical Data ของโครงการที่ผ่านมา</p>
+          <p><strong>3) AI-Powered Template Library:</strong> Template ปี 2568 ต่อยอดด้วย AI Auto-fill · Natural Language Brief Input · Quality Check อัตโนมัติ</p>
+          <p><strong>4) Real-time Workload Dashboard:</strong> Real-time แทน Weekly Report · AI แจ้งเตือนเมื่อมีคน Overload · ป้องกันการรับงานเกินตัว</p>
+          <p><strong>5) Quarterly Review &amp; Iteration:</strong> Review Workflow ทุก 3 เดือน · ใช้ Data จาก Project Management System ในการปรับปรุง</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROBLEM 4 -->
+    <div class="pa-block">
+      <div class="pa-prob">
+        <div class="pa-prob-lbl">ปัญหาที่ 04 จากรายงานปี 2567</div>
+        <div class="pa-prob-text">บทบาทไม่ชัดในโครงการข้ามสายงาน — ใครตัดสินใจ ใครปฏิบัติ ใครสนับสนุน</div>
+      </div>
+      <div class="pa-ans">
+        <div class="pa-ans-lbl">แผนแก้ไขปี 2569 — มี Execution ที่จับต้องได้</div>
+        <div class="pa-ans-text">
+          <p><strong>1) RACI Matrix ทุกโครงการข้ามสายงาน:</strong> Responsible / Accountable / Consulted / Informed · กำหนดก่อนเริ่มโครงการ · มี Template มาตรฐาน</p>
+          <p><strong>2) Project Kickoff Meeting มาตรฐาน:</strong> ทุกโครงการที่มี &gt;1 หน่วยงาน ต้องมี Kickoff Meeting ก่อนเริ่ม · บันทึก Meeting Minutes ใน MS Teams</p>
+          <p><strong>3) Digital Project Charter:</strong> Digital Form ที่ลงนามผ่านระบบ · ติดตามผลได้ Real-time · เปรียบเทียบกับ KPI ที่ตั้งไว้</p>
+          <p><strong>4) Cross-functional Champion + AI Assistant:</strong> Champion มี AI Assistant ช่วยติดตาม Workstream · ส่งสรุปประจำสัปดาห์อัตโนมัติ</p>
+          <p><strong>5) Conflict Resolution Process:</strong> หาก disagree → escalate ที่ผู้บริหารฝ่ายตามลำดับ · ไม่ปล่อยให้คาราคาซัง</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 8 — PEOPLE & CULTURE ═════════════ -->
+<section id="tab-people" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">People &amp; Culture</div>
+    <h2 class="section-h">แผนคนและวัฒนธรรม — สิ่งสำคัญที่สุดของปีนี้</h2>
+    <p class="section-sub">ในรายงานปี 2567 ระบุไว้อย่างตรงไปตรงมาว่า "หมดใจ" — ไม่ใช่เพราะไม่รักงาน แต่เพราะระบบไม่รองรับ ปีนี้ต้องเป็นปีที่ "เติมใจ" กลับเข้าทีม</p>
+    <div class="section-rule"></div>
+
+    <div class="bridge">
+      <div class="bridge-h">หัวใจของปีนี้</div>
+      <div class="bridge-body">"ปี 2568 เริ่มลงทุนในเรื่องคนจริงจัง · ปี 2569 (Scale) คือปีที่ต้อง <strong>รักษาทีมและขยายฐานคนรุ่นใหม่อย่างเป็นระบบ</strong> · เพราะการ Scale จะเกิดขึ้นไม่ได้เลย หากไม่มีคนที่มีทักษะระดับ Advanced อยู่ในทีม"</div>
+    </div>
+
+    <h3 class="section-h" style="font-size:20px;margin-top:32px;margin-bottom:16px">4 ภารกิจหลักด้านคน</h3>
+
+    <div class="grid-2">
+      <div class="card card-gold">
+        <div class="card-eyebrow">ภารกิจที่ 01</div>
+        <div class="card-h">ค่าตอบแทนสะท้อนภาระงาน</div>
+        <div class="card-body">
+          <p><strong>สถานะ (ต่อยอดจากปี 2568):</strong> ระบบ Compensation Cycle 1 ใช้ในปี 2568 แล้ว · ปี 2569 เป็น Cycle 2 ต้องปรับ Framework จากบทเรียนปีแรก</p>
+          <p><strong>Execution:</strong></p>
+          <ul>
+            <li>ส.ค.-ต.ค. 69: ทบทวน <strong>Performance-Based Compensation Framework</strong> จาก Cycle 1</li>
+            <li>พ.ย.-ธ.ค. 69: เสนอ Framework ที่ปรับปรุง · เพิ่ม Long-term Incentive</li>
+            <li>ม.ค. 70: Job Grading Review ครั้งที่ 2 · เพิ่มตำแหน่งใหม่</li>
+            <li><strong>ก.พ. 70: ใช้รอบที่ 2 (Cycle 2)</strong></li>
+            <li>มิ.ย. 70: โบนัสตาม KPI ของแคมเปญ + Long-term Component</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card card-stripe">
+        <div class="card-eyebrow">ภารกิจที่ 02</div>
+        <div class="card-h">Career Path ที่ชัดเจน</div>
+        <div class="card-body">
+          <p><strong>สถานะ:</strong> Career Path เอกสารออกประกาศในปี 2568 · ปี 2569 ต้องเปิด Career Conversation เป็นรอบ 2 และเริ่ม Promotion Cycle จริง</p>
+          <p><strong>Execution:</strong></p>
+          <ul>
+            <li>Q1: Career Conversation รอบ 2 · ใช้ Career Path ที่ออกประกาศปี 2568</li>
+            <li>Q2: Promotion Cycle จริงครั้งแรก</li>
+            <li>Q3 (มี.ค. 70): <strong>ทบทวนและปรับ Career Path</strong> ตามบทเรียน</li>
+            <li>Q4: Career Conversation รอบ 3 · ขยายสู่ตำแหน่งระดับ Senior</li>
+            <li>เพิ่ม Lateral Move Options · International Assignment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card card-teal">
+        <div class="card-eyebrow">ภารกิจที่ 03</div>
+        <div class="card-h">Mentorship &amp; Succession</div>
+        <div class="card-body">
+          <p><strong>สถานะ:</strong> Mentorship Program Cycle 1 ใช้ในปี 2568 · ปี 2569 เริ่ม Mentor-of-Mentors Track และ Leadership Pipeline</p>
+          <p><strong>Execution:</strong></p>
+          <ul>
+            <li>Q1: เริ่ม Mentor-of-Mentors Track · Senior 5+ ปี เป็น Mentor ของ Mentor</li>
+            <li>Q2: Leadership Pipeline Mapping · ระบุ Successor สำหรับ Key Position ทุกตำแหน่ง</li>
+            <li>Q3: Succession Planning Document · Cross-divisional Mentorship</li>
+            <li>Q4: External Mentor Program · เชิญผู้บริหารจากภาคเอกชน</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card card-plum">
+        <div class="card-eyebrow">ภารกิจที่ 04</div>
+        <div class="card-h">Skill Building ที่ทันยุค</div>
+        <div class="card-body">
+          <p><strong>สถานะ:</strong> อบรม 4 ครั้งใช้ในปี 2568 · ปี 2569 ต้องยกระดับเป็น Advanced Topics และเพิ่ม External Certification</p>
+          <p><strong>Execution — 4 ครั้ง/ปี:</strong></p>
+          <ul>
+            <li>ก.ย. 69: Advanced AI Agent Design Workshop</li>
+            <li>ธ.ค. 69: Predictive Analytics &amp; Attribution Advanced</li>
+            <li>มี.ค. 70: Data Science for Marketers</li>
+            <li>มิ.ย. 70: AI-Powered Content at Scale</li>
+            <li>+ External Certification 4 คน/ปี (Google, Meta, HubSpot) · International Conference 2 คน/ปี</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- CULTURE -->
+    <h3 class="section-h" style="font-size:20px;margin-top:36px;margin-bottom:16px">วัฒนธรรมตามแนวสภาสัญจร — ปี 2569</h3>
+    <div class="grid-4">
+      <div class="card card-stripe" style="margin-bottom:0">
+        <div class="card-eyebrow">Adaptability</div>
+        <div class="card-h" style="font-size:16px">ปรับตัวเชิงรุก</div>
+        <div class="card-body" style="font-size:13px">Trend Watch รายไตรมาส · ปรับ Content Calendar ได้ทันที · ทดลองแพลตฟอร์มใหม่ก่อนคู่แข่ง</div>
+      </div>
+      <div class="card card-gold" style="margin-bottom:0">
+        <div class="card-eyebrow">Speed</div>
+        <div class="card-h" style="font-size:16px">เร็วโดยไม่เสียคุณภาพ</div>
+        <div class="card-body" style="font-size:13px">รักษาเป้า 1–2 วัน/ชิ้น สำหรับ Digital · Real-time response สำหรับ Trending · ลดขั้นตอนอนุมัติเพิ่มเติม</div>
+      </div>
+      <div class="card card-teal" style="margin-bottom:0">
+        <div class="card-eyebrow">Be Agile</div>
+        <div class="card-h" style="font-size:16px">Test &amp; Learn</div>
+        <div class="card-body" style="font-size:13px">Minimum Viable Plan สำหรับโครงการใหม่ · A/B Testing แคมเปญ Digital · Quarterly Retrospective</div>
+      </div>
+      <div class="card card-plum" style="margin-bottom:0">
+        <div class="card-eyebrow">Collaboration</div>
+        <div class="card-h" style="font-size:16px">ร่วมมือเหนือโครงสร้าง</div>
+        <div class="card-body" style="font-size:13px">Cross-divisional Squad สำหรับโครงการใหญ่ · MOU ภายในกับคณะวิชา · เครือข่ายภาคีกับสภาหอการค้า</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ TAB 9 — RISK ═════════════ -->
+<section id="tab-risk" class="tab-content">
+  <div class="wrap">
+
+    <div class="section-eyebrow">Risk &amp; Mitigation</div>
+    <h2 class="section-h">ความเสี่ยงและแผนรับมือ</h2>
+    <p class="section-sub">ระบุความเสี่ยงที่อาจส่งผลกระทบต่อแผนปี 2569 (Scale Year) พร้อมแผนรับมือล่วงหน้า · ปีนี้ความเสี่ยงเปลี่ยนจาก "สร้างใหม่" เป็น "ขยายผล" และ "รักษาคน"</p>
+    <div class="section-rule"></div>
+
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th style="width:24%">ความเสี่ยง</th>
+            <th style="width:11%">โอกาส</th>
+            <th style="width:11%">ผลกระทบ</th>
+            <th>แผนรับมือ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="tbl-rotate">การสูญเสียคนเก่งเพราะค่าตอบแทนไม่สะท้อนภาระงาน</td>
+            <td><span class="badge b-red">สูง</span></td>
+            <td><span class="badge b-red">สูง</span></td>
+            <td>ปรับ Compensation Cycle 2 ให้ทันรอบ ก.พ. 70 · เพิ่ม Long-term Incentive · Retention Bonus สำหรับ Top Performer</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">เศรษฐกิจชะลอตัวกระทบยอดผู้สมัคร</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-red">สูง</span></td>
+            <td>เน้นทุนการศึกษา (Rattanamongkol) เป็นจุดขาย · ขยายช่องทาง Financing Options · เพิ่มงบ ป.โท/เอก (กลุ่มที่กระทบน้อยกว่า)</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">การแข่งขัน Digital Ads ทำให้ CPA สูงขึ้น</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td>เพิ่ม Organic Strategy ให้แข็งแกร่ง (TikTok, Reels) · ใช้ Owned Media (CRM Email) เพิ่มขึ้น · ทดสอบ Influencer Marketing · MAISON48 Performance Team รับงาน</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">อิทธิพลภายนอกแทรกแซงโครงการ</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td>Governance Framework ออกประกาศ · Single Point of Contact · ผู้บริหารฝ่ายเป็น Buffer · Escalation Matrix เผยแพร่ทั่วองค์กร</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">Centralized Asset Library ไม่ถูกใช้จริงโดยคณะวิชา</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td>Roadshow Internal กับทุกคณะ · Training Session · ทำให้การใช้งานง่ายกว่าทำเอง · Owner รายเดือน · KPI ของคณบดี</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">การเปลี่ยนแปลงนโยบาย TCAS จาก สอวช.</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td>ติดตามนโยบายรายไตรมาส · Scenario Planning 3 แผน · ปรับแผนทันทีหากมีการเปลี่ยนแปลง · ใช้ Geographic Intelligence Dashboard ตามสถานการณ์</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">การลงทุน MarTech เกินงบประมาณ</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td>Phased Approach — เริ่มจาก Tools ที่จำเป็นที่สุดก่อน · เจรจาสัญญารายปีได้ส่วนลด · Trial ก่อน Commit · ใช้ MAISON48 เป็น Test Environment</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">การสูญเสียโมเมนตัม TikTok เมื่อ Algorithm เปลี่ยน</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-teal">ต่ำ</span></td>
+            <td>กระจายความเสี่ยงไปหลายแพลตฟอร์ม (Reels, Shorts) · สร้าง Owned Audience (CRM, Email) · ไม่พึ่ง Platform เดียว</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">การวัด ROI ไม่สามารถ Attribute ได้ชัดเจน</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-teal">ต่ำ</span></td>
+            <td>ติดตั้ง Attribution Model ตั้งแต่ Q1-Q2 · ใช้ UTM Tagging ทุกแคมเปญ · Survey เสริมข้อมูลเชิงคุณภาพ</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">การทุจริตหรือพฤติกรรมไม่พึงประสงค์ในทีม</td>
+            <td><span class="badge b-teal">ต่ำ</span></td>
+            <td><span class="badge b-red">สูง</span></td>
+            <td>ระบบตรวจสอบสองชั้น (สร้างปี 2567) · Weekly Status Report · Open Communication Culture · กระบวนการทางวินัยทันที</td>
+          </tr>
+          <tr>
+            <td class="tbl-rotate">โครงการ Roadshow 39 จังหวัด ใช้งบเกิน</td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td><span class="badge b-gold">กลาง</span></td>
+            <td>มี Budget Calculator แยกรายจังหวัด (สร้างปี 2567) · ติดตามรายเดือน · ปรับ Allocate ระหว่างจังหวัดได้ทันที</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLOSING -->
+    <h3 class="section-h" style="font-size:22px;margin-top:40px;margin-bottom:12px">บทสรุป — ทำไมปี 2569 ถึงเป็นปีที่สำคัญที่สุด</h3>
+    <div class="card card-gold">
+      <div class="card-body" style="font-size:15px">
+        <p>ปีการศึกษา 2567 = BUILD · ปีการศึกษา 2568 = GROW · ปีการศึกษา 2569 คือปีสุดท้ายของกรอบสามปี — ปีที่ต้องเก็บเกี่ยวผลตอบแทนแบบทบต้นจากทุกการลงทุนที่ผ่านมา</p>
+        <p>ในปี 2567 เราพิสูจน์ว่า "เราสร้างเองได้" — Brand Book ใหม่ In-house Digital Agency ระบบ AI &amp; MarTech ผลคือนักศึกษา +10% สวนทางเศรษฐกิจ TikTok +300% ค่าโฆษณาลด 3 เท่า</p>
+        <p>ในปี 2568 เราพิสูจน์ว่า "เราอยู่ได้" — ระบบ Compensation Cycle 1 · Career Path · SOP ระดับมหาวิทยาลัย · Centralized Asset Library · Quarterly Pillar Campaign · ขยาย Roadshow 39 จังหวัด</p>
+        <p>ในปี 2569 เราต้องพิสูจน์ว่า "เราโตได้แบบทบต้น" — Digital ROI 3.8× · CPA -30% · QS Regional Ranking Submission · AI-Powered Personalization at Scale · JAR-ViS Behavioral Data ใช้จริง · Leadership Pipeline สำหรับ Succession Planning</p>
+        <p>เพราะถ้าปี 2569 เราพิสูจน์ได้ ปี 2570 เราจะกำหนดทิศทาง "Beyond Scale" ของ UTCC ในระดับภูมิภาคอาเซียนได้อย่างมั่นใจ</p>
+        <p style="margin-top:18px;font-family:'Noto Serif Thai',serif;font-size:18px;font-weight:600;color:var(--accent);text-align:center;padding-top:14px;border-top:1px solid var(--rule)">"ปี 2567 เราสร้างได้ · ปี 2568 เราอยู่ได้ · ปี 2569 เราต้องโตได้แบบทบต้น"</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════════ FOOTER ═════════════ -->
+<footer class="footer">
+  <div class="footer-name">University of the Thai Chamber of Commerce</div>
+  <div>ฝ่ายสื่อสารการตลาด · แผนงานประจำปีการศึกษา 2569 (สิงหาคม 2569 – กรกฎาคม 2570)</div>
+  <div style="margin-top:8px;opacity:0.7">Build (2567) → Grow (2568) → <span style="color:#e0a800">Scale (2569)</span> · Year 3 of Strategic Framework</div>
+  <div style="margin-top:8px;opacity:0.5;font-size:11px">เชื่อมโยงข้อมูลจาก: รายงานสรุปผลงานปี 2567/68 · Geographic Intelligence Dashboard 2569 · แผนกลยุทธ์ฝ่ายฯ 2569 · Budget Dashboard v2 · UTCC X Smart Service · MAISON48 · ทุนหัวแถว Rattanamongkol · GS PR Plan · UTCC Networking Day 2026</div>
+</footer>
+
+<script>
+function switchTab(id, btn) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+</script>
+
+</body>
+</html>
